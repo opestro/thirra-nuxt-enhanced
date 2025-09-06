@@ -17,5 +17,16 @@ export default defineNuxtConfig({
       tailwindcss(),
     ],
   },
-  
+
+  runtimeConfig: {
+    // Private keys (only available on server-side)
+    openrouterApiKey: process.env.OPENROUTER_API_KEY,
+    openrouterAppName: process.env.OPENROUTER_APP_NAME || 'ChatSearch',
+    openrouterAppUrl: process.env.OPENROUTER_BASE_URL || 'http://localhost:3000',
+    
+    // Public keys (exposed to client-side)
+    public: {
+      // Add any public config here if needed
+    }
+  }
 })
