@@ -3,8 +3,9 @@ import { streamText } from 'ai'
 
 // Available models configuration
 const AVAILABLE_MODELS = {
-  'gpt-4o-mini': 'openai/gpt-4o-mini',
-  'gemini-2.5-flash-lite': 'google/gemini-2.5-flash-lite'
+  'gpt-5-mini': 'openai/gpt-5-mini',
+  'gemini-2.5-flash-lite': 'google/gemini-2.5-flash-lite',
+  'gpt-5-mini-web': 'openai/gpt-5-mini:online'
 }
 
 export default defineEventHandler(async (event) => {
@@ -19,7 +20,7 @@ export default defineEventHandler(async (event) => {
 
     // Get request body
     const body = await readBody(event)
-    const { messages, model = 'gpt-4o-mini' } = body
+    const { messages, model = 'gpt-5-mini' } = body
 
     // Validate required fields
     if (!messages || !Array.isArray(messages)) {

@@ -15,20 +15,20 @@ import { ref } from 'vue'
 export const useModels = () => {
   // State for models
   const availableModels = ref([])
-  const selectedModel = ref('gpt-4o-mini') // Default model
+  const selectedModel = ref('gpt-5-mini') // Default model
   const isLoadingModels = ref(false)
 
   // Fallback models if API fails
   const fallbackModels = [
     {
-      id: 'gpt-4o-mini',
-      name: 'GPT-4o Mini',
+      id: 'gpt-5-mini',
+      name: 'GPT5-M',
       provider: 'OpenAI',
       description: 'Fast and efficient model for general tasks'
     },
     {
-      id: 'gemini-2.0-flash-exp',
-      name: 'Gemini 2.0 Flash',
+      id: 'gemini-2.5-flash-lite',
+      name: 'Gemini2.5-FL',
       provider: 'Google',
       description: 'Google\'s latest multimodal model'
     }

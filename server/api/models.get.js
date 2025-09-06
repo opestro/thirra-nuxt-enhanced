@@ -1,17 +1,23 @@
 // Available AI models configuration
 const AVAILABLE_MODELS = [
   {
-    id: 'gpt-4o-mini',
-    name: 'GPT-4o Mini',
+    id: 'gpt-5-mini',
+    name: 'GPT-5',
     provider: 'OpenAI',
     description: 'Fast and efficient model for general tasks'
   },
   {
     id: 'gemini-2.5-flash-lite',
-    name: 'Gemini 2.5 Flash Lite',
+    name: 'Gemini-2.5',
     provider: 'Google',
     description: 'Google\'s latest multimodal model'
-  }
+  },
+  {
+    id: 'gpt-5-mini-web',
+    name: 'GPT-5 Search',
+    provider: 'OpenAI',
+    description: 'Fast and efficient model for general tasks'
+  },
 ]
 
 export default defineEventHandler(async (event) => {
@@ -26,7 +32,7 @@ export default defineEventHandler(async (event) => {
 
     return {
       models: AVAILABLE_MODELS,
-      default: 'gpt-4o-mini'
+      default: 'gpt-5-mini'
     }
 
   } catch (error) {
